@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "427052401095",
+    "project_id": "queueless-2e61b",
+    "storage_bucket": "queueless-2e61b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:427052401095:android:14b72d09596aa8b217d9e2",
+        "android_client_info": {
+          "package_name": "com.example.queueless"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoJzOAP4_nWk1M3yoEkVEmatDkvgbhQ0A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
