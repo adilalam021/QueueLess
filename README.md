@@ -4,6 +4,17 @@ QueueLess is a Flutter app for joining a service queue and tracking your turn re
 
 [Open QueueLess on Firebase Hosting](https://queueless-2e61b.web.app/) · [Queue logic and screens](lib/main.dart) · [Sign-in flow](lib/auth_screen.dart)
 
+## Screenshots
+
+**Staff dashboard** · Token **CO-031** is next in the College Office queue. Staff can call the customer from this screen.
+
+![Staff dashboard showing one waiting customer and the Call next customer button](screenshots/staff-dashboard.webp)
+
+| Home dashboard | Live token tracking |
+| --- | --- |
+| [![Customer dashboard showing CO-031 and available services](screenshots/home-dashboard.webp)](screenshots/home-dashboard.webp) | [![College Office token CO-031 with zero people ahead and a Cancel Token button](screenshots/live-token-tracking.webp)](screenshots/live-token-tracking.webp) |
+| Check the active token and browse services. | See how many people are ahead or cancel the token. |
+
 ## How it works
 
 The app has three service queues: **College Office**, **Clinic**, and **Service Centre**. Each has its own token sequence.
